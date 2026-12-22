@@ -17,7 +17,6 @@ You don't need an actual stream deck to use it. Companion both comes with a buil
   <Category>Productivity:</Category>
   <WebUI>http://[IP]:[PORT:8000]</WebUI>
   <TemplateURL/>
-  <Icon>https://bitfocus.io/images/brand/companion.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
